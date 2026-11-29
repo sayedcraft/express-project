@@ -1,11 +1,11 @@
 import app from "./app";
+import config from "./config";
 
-const PORT = process.env.PORT || 5000;
 
 const startServer = () => {
   try {
-    app.listen(PORT, () => {
-      console.log(`Listening on port ${PORT}`);
+    app.listen(config.port, () => {
+      console.log(`Listening on port ${config.port}`);
     });
   } catch (error) {
     console.error("Faild to connect", error);
